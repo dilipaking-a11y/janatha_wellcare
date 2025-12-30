@@ -1,0 +1,39 @@
+<link rel="stylesheet" href="style.css">
+
+<div class="card">
+  <h2>Specialist Panel</h2>
+
+<select id="users" onchange="showDetails()">
+    
+ <option value="">-- Select User --</option>
+</select>
+
+<div id="userDetails" style="margin-top:10px;"></div>
+
+  <div class="ai-grid">
+
+  <div class="ai-card">
+    <h3>🥗 Diet Plan</h3>
+    <div id="diet" class="ai-output"></div>
+  </div>
+
+  <div class="ai-card">
+    <h3>🏋️ Workout Plan</h3>
+    <div id="workout" class="ai-output"></div>
+  </div>
+
+  <div class="ai-card">
+    <h3>🧬 Nutrition Advice</h3>
+    <div id="nutrition" class="ai-output"></div>
+  </div>
+
+  <div class="ai-card">
+    <h3>❤️ Health Suggestions</h3>
+    <div id="advice" class="ai-output"></div>
+  </div>
+
+</div>
+
+  <button onclick="generateAI()">🤖 Generate  Suggestions</button>
+  <button class="btn-glow" onclick="submitPlan()">Submit Care Plan</button>
+<script src="script.js"></script>

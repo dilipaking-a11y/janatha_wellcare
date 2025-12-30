@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>User Health Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-bg">
+
+  <div class="user-card">
+    <h2>🧑‍⚕️ User Health Dashboard</h2>
+    <p class="subtitle">Enter your health details</p>
+
+    <div class="input-box">
+      <span>👤</span>
+      <input id="name" placeholder="Full Name">
+    </div>
+
+    <div class="input-box">
+      <span>🎂</span>
+      <input id="age" type="number" placeholder="Age">
+    </div>
+
+    <div class="input-box">
+      <span>📏</span>
+      <input id="height" type="number" placeholder="Height (cm)">
+    </div>
+
+    <div class="input-box">
+      <span>⚖️</span>
+      <input id="weight" type="number" placeholder="Weight (kg)">
+    </div>
+
+    <div class="input-box">
+      <span>🩺</span>
+      <input id="issue" placeholder="Health Issue (fever, BP, pain)">
+    </div>
+
+    <div class="input-box">
+      <span>🎯</span>
+      <select id="goal">
+        <option>Weight Loss</option>
+        <option>Weight Gain</option>
+        <option>Pain Relief</option>
+        <option>Fitness Improvement</option>
+        <option>Preventing Diabeties</option>
+        <option>cold/ferver</option>
+        <option>General Health</option>
+      </select>
+    </div>
+
+    <button class="btn-glow" onclick="saveHealth()">💾 Save Health Details</button>
+
+    <button class="btn-outline" onclick="goNext()">
+      Next → Specialist Panel
+    </button>
+
+    <hr>
+
+    <button onclick="window.location.href='careplan.html'">
+  View My Care Plan →
+</button>
+<script src="script.js"></script>
+</body>
+</html>

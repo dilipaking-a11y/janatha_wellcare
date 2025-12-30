@@ -1,0 +1,42 @@
+[
+  {
+    "user": "dilip",
+    "diet": "",
+    "workout": "",
+    "nutrition": "",
+    "advice": ""
+  },
+  {
+    "user": "dilip",
+    "diet": "Eat 5–6 meals daily with rice, milk, nuts, bananas.",
+    "workout": "Strength training 4 days/week with progressive overload.",
+    "nutrition": "High-protein foods like eggs, paneer, pulses.",
+    "advice": "Avoid skipping meals and get 7–8 hours of sleep."
+  },
+  {
+    "user": "chandana",
+    "diet": "Anti-inflammatory foods such as fruits and green vegetables.",
+    "workout": "Physiotherapy stretches and light mobility exercises.",
+    "nutrition": "Calcium and Vitamin D rich foods.",
+    "advice": "Avoid heavy lifting and maintain proper posture."
+  },
+  {
+    "user": "vijay sir",
+    "diet": "Low-calorie balanced diet with vegetables and fruits.",
+    "workout": "Cardio exercises for 30–45 minutes daily.",
+    "nutrition": "Increase fiber intake and reduce sugar.",
+    "advice": "Drink plenty of water and stay active."
+  },
+  {
+    "user": "likitha"
+  },
+  {
+    "user": "likitha"
+  },
+  {
+    "user": "likitha"
+  },
+  {
+    "user": "likitha"
+  }
+]

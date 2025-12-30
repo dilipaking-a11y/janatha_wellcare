@@ -1,0 +1,20 @@
+[
+  {
+    "username": "trainer1",
+    "password": "123",
+    "type": "Gym Trainer",
+    "name": "Arjun Fitness"
+  },
+  {
+    "username": "nutri1",
+    "password": "123",
+    "type": "Nutritionist",
+    "name": "Dr Kavya Nutrition"
+  },
+  {
+    "username": "physio1",
+    "password": "123",
+    "type": "Physiotherapist",
+    "name": "Rahul PhysioCare"
+  }
+]

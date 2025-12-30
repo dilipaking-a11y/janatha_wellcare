@@ -1,0 +1,69 @@
+[
+  {
+    "username": "dilip",
+    "password": "123",
+    "age": "",
+    "height": "",
+    "weight": "",
+    "issue": "",
+    "goal": "Weight Loss"
+  },
+  {
+    "username": "chandana",
+    "password": "123",
+    "age": "58",
+    "height": "168",
+    "weight": "65",
+    "issue": "back pain",
+    "goal": "Pain Relief"
+  },
+  {
+    "username": "trainer",
+    "password": "123"
+  },
+  {
+    "username": "likitha",
+    "password": "123",
+    "age": "21",
+    "height": "165",
+    "weight": "60",
+    "issue": "fever",
+    "goal": "cold/ferver"
+  },
+  {
+    "username": "vijay sir",
+    "password": "123",
+    "age": "30",
+    "height": "175",
+    "weight": "80",
+    "issue": "weight loss",
+    "goal": "Weight Loss"
+  },
+  {
+    "username": "disha",
+    "password": "123",
+    "age": "25",
+    "height": "185",
+    "weight": "75",
+    "issue": "head pain",
+    "goal": "Pain Relief"
+  },
+  {
+    "username": "vinodh",
+    "password": "123",
+    "age": "45",
+    "height": "189",
+    "weight": "78",
+    "issue": "back pain",
+    "goal": "Pain Relief"
+  },
+  {
+    "username": "nadana",
+    "password": "123",
+    "age": "21",
+    "height": "178",
+    "weight": "60",
+    "issue": "diabeties",
+    "goal": "Preventing Diabeties"
+  }
+]
